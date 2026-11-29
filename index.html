@@ -467,29 +467,32 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="sec-head">
       <span class="idx mono">02 · Selected work</span>
       <h2 id="work-title" class="rv">Three products, three different problems</h2>
-      <p class="rv">A Hajj and Umrah operations platform, a published client app, and a product I designed and built myself. Screens are real captures from each app.</p>
+      <p class="rv">A delivery app published for a Saudi client, a fashion commerce app, and a full-stack messenger. Screens are real captures from each app.</p>
     </div>
 
     <div class="cases" id="cases">
       <!-- case 1 -->
       <article class="case" aria-labelledby="c0">
         <div class="case-copy">
-          <div class="case-top"><span class="mono dim">Own platform · Hajj &amp; Umrah</span><span class="chip">Operational first release</span></div>
-          <h3 id="c0">Rihal <span class="ar">رِحال</span></h3>
-          <p class="pitch">Arabic-first operations for Hajj and Umrah campaigns: a pilgrim app, a staff app and an admin console on one backend.</p>
+          <div class="case-top"><span class="mono dim">Client work · Efadah</span><span class="chip pub">Google Play · App Store</span></div>
+          <h3 id="c0">Jabha Maak <span class="ar">جبها معك</span></h3>
+          <p class="pitch">A Saudi delivery platform connecting customers with service providers for food, medicine and parcels.</p>
           <dl>
-            <div><dt class="mono">The problem</dt><dd>Pilgrims need their next movement at a glance, while campaign staff need to know who is present at every move, each seeing only their own group.</dd></div>
-            <div><dt class="mono">What I built</dt><dd>Two native Flutter apps for pilgrims and staff, a React admin console and a NestJS + PostgreSQL API: itinerary from the database, journey creation, attendance with duplicate prevention, and help requests that reach the campaign.</dd></div>
-            <div><dt class="mono">Engineering decisions</dt><dd>Group-scoped permissions enforced by the API, idempotent check-ins with version-conflict handling, and integration tests for unauthenticated access, permissions and data isolation.</dd></div>
+            <div><dt class="mono">The problem</dt><dd>Customers need to request a pickup and drop-off in a few taps and follow the order live, while providers need clear requests and exact locations.</dd></div>
+            <div><dt class="mono">What I built</dt><dd>The Flutter app end to end, from the first screen to release on both stores: pickup and drop-off ordering, Google Maps and GPS locations, delivery-status tracking, upcoming trips, profile and wallet, and push notifications.</dd></div>
+            <div><dt class="mono">Engineering decisions</dt><dd>BLoC for order and location state, Dio for the REST API, Firebase Cloud Messaging with local notifications for status updates, Arabic and English with easy_localization, and signing and review work for Google Play and the App Store.</dd></div>
           </dl>
-          <ul class="stack"><li>Flutter</li><li>Riverpod</li><li>React</li><li>NestJS</li><li>PostgreSQL</li><li>Prisma</li></ul>
-          <a class="case-link" href="https://github.com/Husseinabozina/rihal-showcase" target="_blank" rel="noopener">Read the case study on GitHub <span aria-hidden="true">↗</span></a>
+          <ul class="stack"><li>Flutter</li><li>BLoC</li><li>Google Maps</li><li>Geolocator</li><li>FCM</li><li>Dio</li></ul>
+          <div style="display:flex;flex-wrap:wrap;gap:8px 28px">
+            <a class="case-link" href="https://play.google.com/store/apps/details?id=com.efadh.talabiat" target="_blank" rel="noopener">Get it on Google Play <span aria-hidden="true">↗</span></a>
+            <a class="case-link" href="https://apps.apple.com/app/id6754637918" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
-        <div class="case-vis" style="--tint:rgba(70,130,140,.28)">
+        <div class="case-vis" style="--tint:rgba(46,170,150,.24)">
           <span class="num" aria-hidden="true">01</span>
-          <div class="pair sims">
-            <img class="sim" src="assets/img/rihal-pilgrim.webp" alt="Rihal pilgrim home: next movement to Mina" loading="lazy" width="480" height="981">
-            <img class="sim" src="assets/img/rihal-staff.webp" alt="Rihal staff app: group attendance" loading="lazy" width="480" height="981">
+          <div class="pair">
+            <figure class="device"><img src="assets/img/jabhamaeak.webp" alt="Jabha Maak home with upcoming trips" loading="lazy" width="488" height="1074"></figure>
+            <figure class="device"><img src="assets/img/jabhamaeak-profile.webp" alt="Jabha Maak profile with wallet, trips and delivery requests" loading="lazy" width="459" height="1043"></figure>
           </div>
         </div>
       </article>
@@ -497,22 +500,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <!-- case 2 -->
       <article class="case" aria-labelledby="c1">
         <div class="case-copy">
-          <div class="case-top"><span class="mono dim">Client work · Efadah</span><span class="chip pub">Published</span></div>
-          <h3 id="c1">OverDeal</h3>
-          <p class="pitch">An Arabic-first platform for presenting ideas and projects, reviewing opportunities and managing structured requests.</p>
+          <div class="case-top"><span class="mono dim">Own product · Public source</span><span class="chip">Android APK available</span></div>
+          <h3 id="c1">NOVA</h3>
+          <p class="pitch">An editorial fashion commerce app with a distinctive identity and one connected shopping journey.</p>
           <dl>
-            <div><dt class="mono">The problem</dt><dd>A broad product with many entry points had to feel simple on a phone, with a clear path from discovery to project detail to request actions.</dd></div>
-            <div><dt class="mono">What I built</dt><dd>Discovery and home, project and request forms, project detail, request management and account controls.</dd></div>
-            <div><dt class="mono">Engineering decisions</dt><dd>Reusable Flutter UI, correct Arabic and RTL behavior throughout, structured form states for long multi-step forms, and flows built ready for API integration.</dd></div>
+            <div><dt class="mono">The problem</dt><dd>Fashion shoppers browse visually and decide fast, so discovery, variants and checkout had to feel like one continuous flow rather than separate screens.</dd></div>
+            <div><dt class="mono">What I built</dt><dd>Discovery, product variants by size and colour, wishlist, a bag with promo codes, checkout and order confirmation, Firebase-backed accounts and MyFatoorah sandbox payments.</dd></div>
+            <div><dt class="mono">Engineering decisions</dt><dd>BLoC with get_it injection, Retrofit and Dio with Freezed models, Firebase Auth, Firestore and FCM with Cloud Functions, and 30+ test files running in a CI quality workflow on every change.</dd></div>
           </dl>
-          <ul class="stack"><li>Flutter</li><li>Arabic RTL</li><li>Structured forms</li><li>REST</li></ul>
-          <a class="case-link" href="https://husseinabozina.github.io/app-showroom/" target="_blank" rel="noopener">See it in the app showroom <span aria-hidden="true">↗</span></a>
+          <ul class="stack"><li>Flutter</li><li>BLoC</li><li>Firebase</li><li>Cloud Functions</li><li>Retrofit</li><li>MyFatoorah</li></ul>
+          <a class="case-link" href="https://github.com/Husseinabozina/fashion_e_commerce" target="_blank" rel="noopener">Read the case study on GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="case-vis" style="--tint:rgba(80,190,170,.22)">
+        <div class="case-vis" style="--tint:rgba(200,230,60,.18)">
           <span class="num" aria-hidden="true">02</span>
           <div class="pair">
-            <figure class="device"><img src="assets/img/overdeal-1.webp" alt="OverDeal discovery screen" loading="lazy" width="401" height="949"></figure>
-            <figure class="device"><img src="assets/img/overdeal-2.webp" alt="OverDeal account screen" loading="lazy" width="390" height="939"></figure>
+            <figure class="device"><img src="assets/img/nova-discover.webp" alt="NOVA discover screen with the drop radar" loading="lazy" width="520" height="1131"></figure>
+            <figure class="device"><img src="assets/img/nova-bag.webp" alt="NOVA bag with sizes, quantities and promo code" loading="lazy" width="520" height="1131"></figure>
           </div>
         </div>
       </article>
@@ -520,22 +523,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <!-- case 3 -->
       <article class="case" aria-labelledby="c2">
         <div class="case-copy">
-          <div class="case-top"><span class="mono dim">Own product · Design + build</span><span class="chip">Android APK available</span></div>
-          <h3 id="c2">miao <span class="ar">مياو</span></h3>
-          <p class="pitch">A playful app for cat lovers: discover listings, save favorites, and help missing cats find their way home.</p>
+          <div class="case-top"><span class="mono dim">Own product · Full stack</span><span class="chip">Public source</span></div>
+          <h3 id="c2">Mingle</h3>
+          <p class="pitch">An expressive Flutter messenger with its own NestJS and PostgreSQL backend.</p>
           <dl>
-            <div><dt class="mono">The problem</dt><dd>Bring cat listings, favorites and the search for missing cats into one Arabic-first app that feels friendly rather than like a classifieds board.</dd></div>
-            <div><dt class="mono">What I built</dt><dd>The product identity and the Flutter app: listings with breed filters, favorites, and a missing-cat map so lost cats can be reported and found by location.</dd></div>
-            <div><dt class="mono">Engineering decisions</dt><dd>Designed and built by one person, so the visual identity, the components and the connected journeys between list, detail and map were planned together from the start.</dd></div>
+            <div><dt class="mono">The problem</dt><dd>People only trust a chat app when messages never duplicate or disappear and unread states stay right across devices.</dd></div>
+            <div><dt class="mono">What I built</dt><dd>The Flutter app (chats, conversations, people, profiles and unread states) on a feature-first architecture, plus a NestJS + PostgreSQL backend for auth, users, conversations and messages.</dd></div>
+            <div><dt class="mono">Engineering decisions</dt><dd>Cubit with domain repository contracts, rotating refresh sessions with Argon2id, idempotent message sending, cursor pagination, read pointers for unread counts, explicit migrations, and separate mobile and backend CI with end-to-end tests.</dd></div>
           </dl>
-          <ul class="stack"><li>Flutter</li><li>Google Maps</li><li>Product design</li><li>Arabic RTL</li></ul>
-          <a class="case-link" href="https://husseinabozina.github.io/app-showroom/projects/miao/" target="_blank" rel="noopener">Open the miao case page <span aria-hidden="true">↗</span></a>
+          <ul class="stack"><li>Flutter</li><li>Cubit</li><li>Firebase</li><li>NestJS</li><li>PostgreSQL</li><li>CI</li></ul>
+          <a class="case-link" href="https://github.com/Husseinabozina/chat_app" target="_blank" rel="noopener">Read the case study on GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="case-vis" style="--tint:rgba(242,169,59,.22)">
+        <div class="case-vis" style="--tint:rgba(232,150,170,.24)">
           <span class="num" aria-hidden="true">03</span>
           <div class="pair">
-            <figure class="device"><img src="assets/img/miao-1.webp" alt="miao home with cat listings" loading="lazy" width="520" height="1158"></figure>
-            <figure class="device"><img src="assets/img/miao-2.webp" alt="miao missing-cat map" loading="lazy" width="520" height="1158"></figure>
+            <figure class="device"><img src="assets/img/mingle-chats.webp" alt="Mingle chats list with unread badges" loading="lazy" width="520" height="1132"></figure>
+            <figure class="device"><img src="assets/img/mingle-conversation.webp" alt="Mingle conversation with read receipts" loading="lazy" width="520" height="1131"></figure>
           </div>
         </div>
       </article>
@@ -550,13 +553,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </div>
     <div class="rail" id="rail" tabindex="0" aria-label="More apps, scroll horizontally">
-      <a class="tile" href="https://play.google.com/store/apps/details?id=com.efadh.talabiat" target="_blank" rel="noopener">
-        <div class="shot"><figure class="device"><img src="assets/img/jabhamaeak.webp" alt="Jabha Maak upcoming trips" loading="lazy" width="488" height="1074"></figure></div>
-        <div class="body"><h4>Jabha Maak · جبها معك</h4><p>Saudi delivery platform connecting customers with service providers for food, medicine and parcels, with GPS locations and order tracking.</p><span class="meta">PUBLISHED ON GOOGLE PLAY · CLIENT WORK</span></div>
+      <a class="tile" href="https://play.google.com/store/apps/details?id=com.app.overdeal" target="_blank" rel="noopener">
+        <div class="shot"><figure class="device"><img src="assets/img/overdeal-1.webp" alt="OverDeal discovery screen" loading="lazy" width="401" height="949"></figure></div>
+        <div class="body"><h4>OverDeal</h4><p>An Arabic-first platform for presenting ideas and projects, reviewing opportunities and managing structured requests.</p><span class="meta">PUBLISHED ON GOOGLE PLAY · CLIENT WORK</span></div>
       </a>
-      <a class="tile" href="https://github.com/Husseinabozina/fashion_e_commerce" target="_blank" rel="noopener">
-        <div class="shot"><figure class="device"><img src="assets/img/nova-discover.webp" alt="NOVA discover screen" loading="lazy" width="520" height="1131"></figure></div>
-        <div class="body"><h4>NOVA</h4><p>Fashion commerce with discovery, product variants, wishlist, bag, checkout and MyFatoorah sandbox payments.</p><span class="meta">FLUTTER · FIREBASE · PUBLIC SOURCE</span></div>
+      <a class="tile" href="https://husseinabozina.github.io/app-showroom/projects/miao/" target="_blank" rel="noopener">
+        <div class="shot"><figure class="device"><img src="assets/img/miao-1.webp" alt="miao home with cat listings" loading="lazy" width="520" height="1158"></figure></div>
+        <div class="body"><h4>miao · مياو</h4><p>Cat listings, favorites and a missing-cat map in one playful Arabic-first app, designed and built by me.</p><span class="meta">FLUTTER · GOOGLE MAPS · APK AVAILABLE</span></div>
       </a>
       <a class="tile" href="https://husseinabozina.github.io/app-showroom/projects/myshop/" target="_blank" rel="noopener">
         <div class="shot"><figure class="device"><img src="assets/img/myshop.webp" alt="MyShop storefront" loading="lazy" width="520" height="1131"></figure></div>
@@ -690,7 +693,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <ul>
             <li>Built Flutter products and engineering showcases, plus native iOS and Android projects focused on architecture, testing, CI and release readiness.</li>
             <li>Owned a custom backend on an end-to-end project, from data model to mobile client.</li>
-            <li>Built Rihal, a Hajj and Umrah operations platform: pilgrim and staff Flutter apps, a React admin console and a NestJS + PostgreSQL API.</li>
+            <li>Built Mingle, a Flutter messenger with its own NestJS + PostgreSQL backend: auth, conversations, messages and read states, with CI and end-to-end tests.</li>
             <li>Built NOVA, a fashion commerce flow with variants, wishlist, bag, checkout and MyFatoorah sandbox payments.</li>
           </ul>
         </div>
