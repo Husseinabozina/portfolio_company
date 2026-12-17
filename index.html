@@ -164,6 +164,7 @@ section{position:relative}
 .case-vis .pair{display:flex;gap:18px;align-items:center}
 .case-vis .device{--w:200px}
 .case-vis .device:nth-child(2){translate:0 40px}
+.case-vis .jabha-screens .device:nth-child(2){translate:none}
 .case-vis .sim{width:210px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
 .case-vis .sim:nth-child(2){translate:0 40px}
 .case-vis .num{position:absolute;left:24px;bottom:14px;font-family:var(--display);font-weight:800;font-size:120px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(236,231,222,.09)}
@@ -490,9 +491,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </div>
         <div class="case-vis" style="--tint:rgba(46,170,150,.24)">
           <span class="num" aria-hidden="true">01</span>
-          <div class="pair">
-            <figure class="device"><img src="assets/img/jabhamaeak.webp" alt="Jabha Maak home with upcoming trips" loading="lazy" width="488" height="1074"></figure>
-            <figure class="device"><img src="assets/img/jabhamaeak-profile.webp" alt="Jabha Maak profile with wallet, trips and delivery requests" loading="lazy" width="459" height="1043"></figure>
+          <div class="pair jabha-screens">
+            <figure class="device"><img src="assets/img/jabha-home-original.webp" alt="Jabha Maak home screen" loading="lazy" width="720" height="1526"></figure>
+            <figure class="device"><img src="assets/img/jabha-service-original.webp" alt="Jabha Maak delivery service selection" loading="lazy" width="720" height="1526"></figure>
           </div>
         </div>
       </article>
@@ -588,6 +589,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <a class="tile" href="https://github.com/Husseinabozina/task_management_native" target="_blank" rel="noopener">
         <div class="shot"><figure class="device"><img src="assets/img/mahami-1.webp" alt="Mahami native task manager" loading="lazy" width="520" height="1158"></figure></div>
         <div class="body"><h4>Mahami · مهامي</h4><p>One task manager written twice in native code: SwiftUI with SwiftData on iOS, Jetpack Compose with Room on Android.</p><span class="meta">SWIFTUI · COMPOSE · PUBLIC SOURCE</span></div>
+      </a>
+      <a class="tile cta" href="https://github.com/Husseinabozina/azan" target="_blank" rel="noopener">
+        <div><span class="meta">FLUTTER · MOSQUE DISPLAYS</span><h4 style="margin-top:12px">Azan <span class="ar" lang="ar">روائع الأذان</span></h4><p>A display app for mosques in Saudi Arabia, built in Flutter to show prayer and iqama times and multilingual devotional content.</p><span class="case-link" style="margin:16px auto 0">View the project <span aria-hidden="true">↗</span></span></div>
       </a>
       <a class="tile cta" href="https://husseinabozina.github.io/app-showroom/" target="_blank" rel="noopener">
         <div><h4>All 12 projects</h4><p>Every app with screens, status and source availability in the showroom.</p><span class="case-link" style="margin:16px auto 0">Open the showroom <span aria-hidden="true">↗</span></span></div>
